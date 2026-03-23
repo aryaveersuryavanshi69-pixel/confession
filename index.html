@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 💕</title>
+
+<style>
+body {
+margin: 0;
+font-family: 'Comic Sans MS', cursive;
+background: linear-gradient(135deg, #ffd6e8, #ffc0cb);
+overflow: hidden;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+.sparkle {
+position: absolute;
+width: 6px;
+height: 6px;
+background: white;
+border-radius: 50%;
+animation: sparkle 3s infinite;
+}
+
+@keyframes sparkle {
+0% {opacity: 0;}
+50% {opacity: 1;}
+100% {opacity: 0;}
+}
+
+.container {
+text-align: center;
+color: #ff4d88;
+}
+
+h1 {
+font-size: 2.5rem;
+}
+
+.cat {
+font-size: 80px;
+animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+0%,100% {transform: translateY(0);}
+50% {transform: translateY(-15px);}
+}
+
+button {
+margin-top: 20px;
+padding: 12px 25px;
+font-size: 1.2rem;
+border: none;
+border-radius: 25px;
+background: white;
+color: #ff4d88;
+cursor: pointer;
+}
+
+button:hover {
+transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<script>
+for(let i=0;i<40;i++){
+let s=document.createElement("div");
+s.className="sparkle";
+s.style.top=Math.random()*100+"vh";
+s.style.left=Math.random()*100+"vw";
+document.body.appendChild(s);
+}
+
+function nextPage(){
+window.location.href="page2.html";
+}
+</script>
+
+<div class="container">
+<h1>I need to tell you something 💕</h1>
+<div class="cat">🐱✨</div>
+<button onclick="nextPage()">Next ➡️</button>
+</div>
+
+</body>
+</html>
